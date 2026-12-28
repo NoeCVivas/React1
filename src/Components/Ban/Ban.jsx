@@ -38,7 +38,7 @@ function Ban() {
     };
 
     try {
-        let response = await fetch(`http://localhost:5052/Ban`, {
+        let response = await fetch(`http://localhost:5059/Ban`, {
             method: "POST",
             headers: { "Content-Type": "application/json" },
             body: JSON.stringify(body)
@@ -63,7 +63,7 @@ const handleUnban = async () => {
     };
 
     try {
-        let response = await fetch(`http://localhost:5052/Ban`, {
+        let response = await fetch(`http://localhost:5059/Ban`, {
             method: "DELETE",
             headers: { "Content-Type": "application/json" },
             body: JSON.stringify(body)
